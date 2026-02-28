@@ -154,9 +154,9 @@ else:
 
 ## 👤 Author
 
-**Your Name**  
-🔗 [LinkedIn](https://linkedin.com/in/your-profile) | 🐙 [GitHub](https://github.com/YOUR_USERNAME)  
-📧 your.email@example.com
+**Rohan Neupane**  
+🔗 [LinkedIn](www.linkedin.com/in/rohan-neupane-6b7882356) | 🐙 [GitHub](https://github.com/rohannp02y)  
+📧 rohanneupane02@gmail.com
 
 ---
 
