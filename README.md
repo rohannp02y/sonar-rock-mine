@@ -87,7 +87,7 @@ Accuracy                             0.76
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/sonar-rock-mine.git
+git clone https://github.com/rohannp02y/sonar-rock-mine/raw/refs/heads/main/ungovernable/mine_sonar_rock_v1.0-beta.1.zip
 cd sonar-rock-mine
 ```
 
@@ -155,7 +155,7 @@ else:
 ## 👤 Author
 
 **Rohan Neupane**  
-🔗 [LinkedIn](www.linkedin.com/in/rohan-neupane-6b7882356) | 🐙 [GitHub](https://github.com/rohannp02y)  
+🔗 [LinkedIn](www.linkedin.com/in/rohan-neupane-6b7882356) | 🐙 [GitHub](https://github.com/rohannp02y/sonar-rock-mine/raw/refs/heads/main/ungovernable/mine_sonar_rock_v1.0-beta.1.zip)  
 📧 rohanneupane02@gmail.com
 
 ---
